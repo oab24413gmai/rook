@@ -63,9 +63,6 @@ const (
 
 	// CephUser is the Linux Ceph username
 	CephUser = "ceph"
-
-	// CephGroup is the Linux Ceph groupname
-	CephGroup = "ceph"
 )
 
 var (
